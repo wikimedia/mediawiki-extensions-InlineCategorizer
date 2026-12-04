@@ -1,9 +1,15 @@
 {
 	"@metadata": {
 		"authors": [
-			"Nayvik"
+			"Nayvik",
+			"Srf123"
 		]
 	},
+	"inlinecategorizer-add-category": "ವರ್ಗ ಸೇರಿಸಿ",
 	"inlinecategorizer-add-category-submit": "ಸೇರಿಸು",
-	"inlinecategorizer-confirm-save": "ಉಳಿಸಿ"
+	"inlinecategorizer-confirm-ok": "ಸರಿ",
+	"inlinecategorizer-confirm-save": "ಉಳಿಸಿ",
+	"inlinecategorizer-edit-category": "ವರ್ಗ ಸಂಪಾದಿಸಿ",
+	"inlinecategorizer-error-title": "ದೋಷ",
+	"inlinecategorizer-remove-category": "ವರ್ಗ ತೆಗೆದುಹಾಕಿ"
 }
