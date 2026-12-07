@@ -30,7 +30,11 @@
 			// U+1D11E (MUSICAL SYMBOL G CLEF)
 			[ '\uD834\uDD1E', '\uD834\uDD1E' ]
 		].forEach( ( test ) => {
-			assert.strictEqual( inlineCategorizer.makeCaseInsensitive( test[ 0 ] ), test[ 1 ] );
+			assert.strictEqual(
+				// Normalize \x2d to \- to support mw.util.escapeRegExp() before and after T443755
+				inlineCategorizer.makeCaseInsensitive( test[ 0 ] ).replace( /\\x2d/g, '\\-' ),
+				test[ 1 ]
+			);
 		} );
 	} );
 
