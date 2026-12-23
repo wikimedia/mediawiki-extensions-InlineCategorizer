@@ -1,0 +1,29 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"inlinecategorizer-desc": "JavaScript ماڈیول جیڑھا صفحے توں سدھا ونکی لنک بدلݨ، شامل کرݨ اتے ہٹاوݨ فعال کریندے",
+	"inlinecategorizer-add-category": "ونکی شامل کرو",
+	"inlinecategorizer-add-category-submit": "شامل کرو",
+	"inlinecategorizer-add-category-summary": "زمرہ \"$1\" شامل کرو",
+	"inlinecategorizer-api-error": "API ہک نقص موٹایا: $1: $2۔",
+	"inlinecategorizer-api-unknown-error": "API ہک نامعلوم نقص موٹایا۔",
+	"inlinecategorizer-cancel": "تبدیلی منسوخ کرو",
+	"inlinecategorizer-cancel-all": "ساریاں تبدیلیاں منسوخ کرو",
+	"inlinecategorizer-category-already-present": "اے صفحہ پہلے ہی زمرے \"$1\" نال تعلق رکھدے",
+	"inlinecategorizer-category-hook-error": "ہک مقامی فنکشن تبدیلیاں کوں محفوظ تھیوݨ توں روکیا۔",
+	"inlinecategorizer-category-question": "تساں ہیٹھلیاں تبدیلیاں کیوں کرݨ چاہندے او:",
+	"inlinecategorizer-confirm-ok": "ٹھیک ہے",
+	"inlinecategorizer-confirm-save": "محفوظ کرو",
+	"inlinecategorizer-confirm-save-all": "ساریاں تبدیلیاں محفوظ کرو",
+	"inlinecategorizer-confirm-title": "عمل دی تصدیق کرو",
+	"inlinecategorizer-edit-category": "زمرہ ترمیم کرو",
+	"inlinecategorizer-edit-category-error": "زمرہ \"$1\" ترمیم کائنی تھی سڳا۔ اے عام طور تے اوں ویلے تھیندے جݙاں زمرہ صفحے وچ سانچے دے ذریعے شامل کیتا ڳیا ہووے۔",
+	"inlinecategorizer-edit-category-summary": "زمرہ \"$1\" کوں \"$2\" وچ بدلو",
+	"inlinecategorizer-error-title": "نقص",
+	"inlinecategorizer-remove-category": "زمرہ ہٹاؤ",
+	"inlinecategorizer-remove-category-error": "زمرہ \"$1\" ہٹایا کائنی ونڄ سڳا۔ اے عام طور تے اوں ویلے تھیندے جݙاں زمرہ صفحے وچ سانچے دے ذریعے شامل کیتا ڳیا ہووے۔",
+	"inlinecategorizer-remove-category-summary": "زمرہ \"$1\" ہٹاؤ"
+}
