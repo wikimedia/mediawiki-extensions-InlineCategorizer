@@ -2,10 +2,11 @@
 	"@metadata": {
 		"authors": [
 			"AnakngAraw",
+			"Jojit fb",
 			"Sky Harbor"
 		]
 	},
-	"inlinecategorizer-desc": "Ang modulo ng JavaScript na nagpapakaya na tuwirang baguhin, dagdagan at tanggalin ang mga kawing ng kategorya magmula sa isang pahina",
+	"inlinecategorizer-desc": "Ang modulo ng JavaScript na nagpapakaya na tuwirang baguhin, dagdagan at tanggalin ang mga link ng kategorya magmula sa isang pahina",
 	"inlinecategorizer-add-category": "Magdagdag ng kategorya",
 	"inlinecategorizer-add-category-submit": "Idagdag",
 	"inlinecategorizer-add-category-summary": "Idagdag ang kategoryang \"$1\"",
